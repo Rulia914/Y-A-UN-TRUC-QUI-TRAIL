@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Y a un truc qui blog — Sac à dos 40L Trailwood</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        forest: '#2C3B2D',
+                        moss: '#8FAF6A',
+                        stone: '#6B7B5E',
+                        earth: '#A8845C',
+                        linen: '#F0EBE1',
+                        bark: '#4A3728',
+                        fog: '#D6CEBF',
+                    },
+                    fontFamily: {
+                        display: ['"Playfair Display"', 'Georgia', 'serif'],
+                        body: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Inter', system-ui, sans-serif;
+            background: #F0EBE1;
+        }
+
+        .font-display {
+            font-family: 'Playfair Display', Georgia, serif;
+        }
+
+        .tag {
+            letter-spacing: 0.12em;
+        }
+    </style>
+</head>
+
+<body class="text-forest min-h-screen">
+
+    <!-- NAV -->
+    <header class="bg-forest text-linen">
+        <div class="max-w-5xl mx-auto px-5 flex items-center justify-between h-16">
+            <a href="index.html"
+                class="font-display text-xl font-bold italic text-linen hover:text-moss transition-colors duration-200">
+                Y a un truc qui blog
+            </a>
+            <nav>
+                <ul class="flex items-center gap-2">
+                    <li>
+                        <a href="index.html"
+                            class="tag text-xs font-semibold uppercase px-3 py-1.5 text-fog hover:text-moss transition-colors duration-200">
+                            Blog
+                        </a>
+                    </li>
+                    <li>
+                        <a href="products.html"
+                            class="tag text-xs font-semibold uppercase px-3 py-1.5 bg-moss text-forest rounded-sm">
+                            Produits
+                        </a>
+                    </li>
+                    <li>
+                        <a href="qui.html"
+                            class="tag text-xs font-semibold uppercase px-3 py-1.5 text-fog hover:text-moss transition-colors duration-200">
+                            Qui je suis
+                        </a>
+                    </li>
+                    <li>
+                        <a href="contacts.html"
+                            class="tag text-xs font-semibold uppercase px-3 py-1.5 text-fog hover:text-moss transition-colors duration-200">
+                            Contacts
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- IMAGE HERO produit -->
+    <div class="bg-stone/40 relative overflow-hidden" style="height: 260px;">
+        <svg class="absolute inset-0 w-full h-full" viewBox="0 0 1000 260" xmlns="http://www.w3.org/2000/svg"
+            preserveAspectRatio="xMidYMid slice">
+            <rect width="1000" height="260" fill="#3D5040" />
+            <circle cx="120" cy="70" r="150" fill="#2C3B2D" opacity="0.7" />
+            <circle cx="600" cy="40" r="190" fill="#4A6040" opacity="0.5" />
+            <circle cx="880" cy="120" r="140" fill="#3A5035" opacity="0.6" />
+        </svg>
+        <div class="absolute bottom-5 left-5 z-10">
+            <nav aria-label="Fil d'Ariane">
+                <ol class="flex items-center gap-2 text-xs">
+                    <li><a href="products.html"
+                            class="tag font-semibold uppercase text-moss hover:text-linen transition-colors">Produits</a>
+                    </li>
+                    <li class="text-fog/40">/</li>
+                    <li class="tag font-semibold uppercase text-fog/70 truncate">Sac à dos 40L Trailwood</li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+
+    <!-- CONTENT -->
+    <div class="max-w-5xl mx-auto px-5 py-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+
+            <!-- FICHE PRODUIT -->
+            <article class="lg:col-span-8">
+                <div class="mb-8">
+                    <span
+                        class="tag text-xs font-semibold uppercase px-2.5 py-1 bg-moss/15 text-stone rounded-sm border border-moss/25 inline-block mb-4">#trek</span>
+                    <h1 class="font-display text-4xl md:text-5xl font-black italic leading-tight text-forest mb-4">
+                        Sac à dos 40L Trailwood
+                    </h1>
+                    <p class="font-display text-3xl font-bold text-earth mb-4">89,00&nbsp;€</p>
+                    <div class="w-12 h-1 bg-moss rounded-full"></div>
+                </div>
+
+                <div class="space-y-5 text-stone leading-relaxed">
+                    <p>
+                        Conçu en toile recyclée résistante à l'eau, ce sac 40 litres allie légèreté et robustesse
+                        pour les treks de plusieurs jours en autonomie. Son dos ventilé et ses bretelles ajustables
+                        répartissent la charge sans tirer sur les épaules, même sur les longues montées.
+                    </p>
+                    <p>
+                        Compartiment principal modulable, poche hydratation intégrée et système d'attache pour
+                        bâtons de marche ou tapis de sol. Pensé pour durer, réparable pièce par pièce plutôt que
+                        jetable.
+                    </p>
+                </div>
+
+                <!-- Caractéristiques -->
+                <div class="mt-8 pt-6 border-t border-fog">
+                    <p class="tag text-xs font-semibold uppercase text-stone tracking-widest mb-4">Caractéristiques
+                    </p>
+                    <ul class="grid grid-cols-2 gap-3 text-sm">
+                        <li class="flex items-center gap-2">
+                            <span class="w-1.5 h-1.5 rounded-full bg-moss flex-shrink-0"></span>
+                            <span class="text-stone">Capacité 40 litres</span>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="w-1.5 h-1.5 rounded-full bg-moss flex-shrink-0"></span>
+                            <span class="text-stone">Poids 1,2&nbsp;kg</span>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="w-1.5 h-1.5 rounded-full bg-moss flex-shrink-0"></span>
+                            <span class="text-stone">Toile recyclée</span>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="w-1.5 h-1.5 rounded-full bg-moss flex-shrink-0"></span>
+                            <span class="text-stone">Déperlant naturel</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="mt-10 pt-6 border-t border-fog">
+                    <a href="products.html"
+                        class="inline-flex items-center gap-2 tag text-xs font-semibold uppercase text-stone hover:text-forest transition-colors duration-200 group">
+                        <svg class="w-4 h-4 group-hover:-translate-x-1 transition-transform duration-200" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                                d="M15 19l-7-7 7-7" />
+                        </svg>
+                        Retour aux produits
+                    </a>
+                </div>
+            </article>
+
+            <!-- SIDEBAR -->
+            <aside class="lg:col-span-4 space-y-5">
+                <div class="sticky top-5 space-y-5">
+
+                    <!-- CTA achat -->
+                    <div class="bg-forest rounded-xl p-5">
+                        <p class="tag text-xs font-semibold uppercase text-moss tracking-widest mb-2">Disponibilité
+                        </p>
+                        <p class="font-display text-lg font-bold italic text-linen mb-4">En stock</p>
+                        <button
+                            class="w-full tag text-xs font-semibold uppercase bg-moss text-forest py-3 rounded-sm hover:bg-linen transition-colors duration-200">
+                            Ajouter au panier
+                        </button>
+                    </div>
+
+                    <!-- Autres produits -->
+                    <div class="bg-linen border border-fog rounded-xl p-5">
+                        <p class="tag text-xs font-semibold uppercase text-stone tracking-widest mb-4">Vous aimerez
+                            aussi</p>
+                        <ul class="space-y-3">
+                            <li>
+                                <a href="product.html" class="block group py-2 border-b border-fog last:border-0">
+                                    <span
+                                        class="font-display text-sm font-bold italic text-forest group-hover:text-moss transition-colors duration-150 block leading-snug">Bâtons
+                                        de marche carbone</span>
+                                    <span class="tag text-xs font-medium uppercase text-stone mt-0.5 block">59,00
+                                        €</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="product.html" class="block group py-2 border-b border-fog last:border-0">
+                                    <span
+                                        class="font-display text-sm font-bold italic text-forest group-hover:text-moss transition-colors duration-150 block leading-snug">Gourde
+                                        isotherme 750ml</span>
+                                    <span class="tag text-xs font-medium uppercase text-stone mt-0.5 block">24,90
+                                        €</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="product.html" class="block group py-2">
+                                    <span
+                                        class="font-display text-sm font-bold italic text-forest group-hover:text-moss transition-colors duration-150 block leading-snug">Tente
+                                        2 places ultralight</span>
+                                    <span class="tag text-xs font-medium uppercase text-stone mt-0.5 block">219,00
+                                        €</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                </div>
+            </aside>
+
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="bg-forest text-fog/40 py-7 border-t border-moss/20">
+        <div class="max-w-5xl mx-auto px-5 flex flex-col md:flex-row items-center justify-between gap-3 text-xs">
+            <span class="font-display italic text-fog/60 text-sm">Y a un truc qui blog</span>
+            <span>&copy; EAFC 2023</span>
+        </div>
+    </footer>
+
+</body>
+
+</html>
